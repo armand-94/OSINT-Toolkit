@@ -1,0 +1,273 @@
+{
+  "youtube.com": {
+    "username": {
+      "by": "xpath",
+      "selector": "//span[contains(@class,'ytAttributedStringWhiteSpacePreWrap') and @role='text']"
+    },
+    "handle": {
+      "by": "xpath",
+      "selector": "//yt-content-metadata-view-model//span[contains(text(),'@')]"
+    },
+    "subscribers": {
+      "by": "xpath",
+      "selector": "//yt-content-metadata-view-model//span[contains(text(),'subscriber')]"
+    }
+  },
+  "twitch.tv": {
+    "username": {
+      "by": "xpath",
+      "selector": "//h1[contains(@class,'ScTitleText')]"
+    },
+    "followers": {
+      "by": "xpath",
+      "selector": "//p[contains(@class,'CoreText') and contains(text(),'follower')]"
+    }
+  },
+  "m.twitch.tv": {
+    "username": {
+      "by": "xpath",
+      "selector": "//h1[contains(@class,'ScTitleText')]"
+    }
+    
+  },
+  "x.com": {
+  "username": {
+    "by": "xpath",
+    "selector": "//div[@data-testid='UserName']//div[contains(@class,'r-adyw6z') and contains(@class,'r-135wba7')]"
+  },
+  "handle": {
+    "by": "xpath",
+    "selector": "//div[@data-testid='UserName']//span[starts-with(text(),'@')]"
+  },
+  "following": {
+    "by": "xpath",
+    "selector": "//a[contains(@href,'/following')]//span[@class and contains(@class,'r-b88u0q')]//span"
+  },
+  "followers": {
+    "by": "xpath",
+    "selector": "//a[contains(@href,'verified_followers')]//span[@class and contains(@class,'r-b88u0q')]//span"
+  }
+},
+"twitter.com": {
+  "username": {
+    "by": "xpath",
+    "selector": "//div[@data-testid='UserName']//div[contains(@class,'r-adyw6z') and contains(@class,'r-135wba7')]"
+  },
+  "handle": {
+    "by": "xpath",
+    "selector": "//div[@data-testid='UserName']//span[starts-with(text(),'@')]"
+  },
+  "following": {
+    "by": "xpath",
+    "selector": "//a[contains(@href,'/following')]//span[@class and contains(@class,'r-b88u0q')]//span"
+  },
+  "followers": {
+    "by": "xpath",
+    "selector": "//a[contains(@href,'verified_followers')]//span[@class and contains(@class,'r-b88u0q')]//span"
+  }
+},
+"facebook.com": {
+  "followers": {
+    "by": "xpath",
+    "selector": "//strong[contains(@class,'html-strong')]/following-sibling::text()[contains(.,'Followers') or contains(.,'followers')]/preceding-sibling::strong[1]"
+  },
+  "following": {
+    "by": "xpath",
+    "selector": "//strong[contains(@class,'html-strong') and following-sibling::text()[normalize-space()='following' or normalize-space()=' following']]"
+  },
+  "reviews": {
+    "by": "xpath",
+    "selector": "//span[contains(@class,'x193iq5w') and contains(text(),'recommend')]"
+  }
+},
+"7cups.com": {
+  "username": {
+    "by": "xpath",
+    "selector": "//span[contains(@class,'fw-semibold') and contains(@class,'fs-5') and contains(@class,'align-middle')]"
+  },
+  "stars": {
+    "by": "xpath",
+    "selector": "//i[contains(@class,'fa-star')]/following-sibling::span[contains(@class,'fw-normal')]"
+  },
+  "rank": {
+    "by": "xpath",
+    "selector": "//span[contains(@class,'ms-2') and contains(@class,'fw-normal') and not(contains(@class,'d-flex'))]"
+  },
+  "listens_to": {
+    "by": "xpath",
+    "selector": "//span[@class='me-2' and text()='Listens to']/../span[contains(@class,'fw-semibold')]"
+  },
+  "language": {
+    "by": "xpath",
+    "selector": "//span[@class='me-2' and text()='Languages']/../span[contains(@class,'fw-semibold')]"
+  },
+  "listener_since": {
+    "by": "xpath",
+    "selector": "//span[@class='me-2' and text()='Listener since']/../span[contains(@class,'fw-semibold')]"
+  },
+  "last_active": {
+    "by": "xpath",
+    "selector": "//span[@class='me-2' and text()='Last active']/../span[contains(@class,'fw-semibold')]"
+  },
+  "gender": {
+    "by": "xpath",
+    "selector": "//span[@class='me-2' and text()='Gender']/../span[contains(@class,'fw-semibold')]"
+  }
+
+},
+"about.me": {
+  "username": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'body-content')]//h1[@class='name']"
+  },
+  "location": {
+    "by": "xpath",
+    "selector": "//h2[@class='headline']//span[@class='location'][not(.//span)]"
+  },
+  "company_link": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'glyph-commercial-building')]",
+    "attr": "href"
+  },
+  "twitter": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'social-link') and contains(@title,'Twitter')]",
+    "attr": "href"
+  },
+  "facebook": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'social-link') and contains(@title,'Facebook')]",
+    "attr": "href"
+  },
+  "linkedin": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'social-link') and contains(@title,'LinkedIn')]",
+    "attr": "href"
+  }
+},
+"independent.academia.edu": {
+  "username": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'title-container')]//h1"
+  },
+  "following": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'js-profile-followees')]//p[@class='data']"
+  },
+  "followers": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'js-profile-followers')]//p[@class='data']"
+  },
+  "public_views": {
+    "by": "xpath",
+    "selector": "//span[contains(@class,'js-profile-view-count')]"
+  }
+},
+"airbit.com": {
+  "username": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'single-producer__header__producerinfo_username')]//span[contains(@class,'tw-truncate')]"
+  },
+  "plays": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'single-producer__header__stats')]//span[contains(@class,'tw-text-base') and contains(@class,'tw-font-bold')][1]"
+  },
+  "followers": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'single-producer__header__stats_likes')]//span[contains(@class,'tw-text-base') and contains(@class,'tw-font-bold')]"
+  },
+  "comments": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'single-producer__header__stats_comments')]//span[contains(@class,'tw-text-base') and contains(@class,'tw-font-bold')]"
+  },
+  "tier": {
+    "by": "xpath",
+    "selector": "//span[contains(@class,'tw-ml-1') and contains(@class,'tw-text-xs') and contains(@class,'tw-font-medium')]"
+  }
+},
+"allmylinks.com": {
+  "handle": {
+    "by": "xpath",
+    "selector": "//span[contains(@class,'profile-usertag')]"
+  },
+  "first_link_title": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'list-item') and contains(@class,'link')]//span[contains(@class,'link-title')][1]"
+  },
+  "first_link_url": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'list-item') and contains(@class,'link')][1]",
+    "attr": "href"
+  },
+  "instagram": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'list-item') and .//span[@class='link-title' and normalize-space()='instagram']]",
+    "attr": "href"
+  },
+  "personal_site": {
+    "by": "xpath",
+    "selector": "//a[contains(@class,'list-item') and .//span[@class='link-title' and normalize-space()='personal']]",
+    "attr": "href"
+  }
+},
+"anilist.co": {
+  "username": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'name-wrapper')]//h1[contains(@class,'name')]"
+  },
+  "total_anime": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'list-stats')]//div[@class='label' and text()='Total Anime']/../div[@class='value']"
+  },
+  "days_watched": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'list-stats')]//div[@class='label' and text()='Days Watched']/../div[@class='value']"
+  },
+  "anime_mean_score": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'list-stats')]//div[@class='label' and text()='Mean Score'][1]/../div[@class='value']"
+  },
+  "total_manga": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'list-stats')]//div[@class='label' and text()='Total Manga']/../div[@class='value']"
+  },
+  "chapters_read": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'list-stats')]//div[@class='label' and text()='Chapters Read']/../div[@class='value']"
+  },
+  "manga_mean_score": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'list-stats')]//div[@class='label' and text()='Mean Score'][2]/../div[@class='value']"
+  }
+},
+"developer.apple.com": {
+  "username": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'user-name')]//h2[contains(@class,'user-nickname')]"
+  },
+  "points": {
+    "by": "xpath",
+    "selector": "//span[@id='reputation-count' and .//span[contains(text(),'Points')]]"
+  },
+  "posts": {
+    "by": "xpath",
+    "selector": "//span[@id='reputation-count' and .//span[contains(text(),'Posts')]]"
+  },
+  "accepted": {
+    "by": "xpath",
+    "selector": "//span[@id='reputation-count' and .//span[contains(text(),'Accepted')]]"
+  },
+  "apple_recommended": {
+    "by": "xpath",
+    "selector": "//span[@id='reputation-count' and .//span[contains(text(),'Apple Recommended')]]"
+  },
+  "last_seen": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'user-activity-history-item')][.//span[@data-cy='lastSeen']]//span[@class='postTime']"
+  },
+  "member_for": {
+    "by": "xpath",
+    "selector": "//div[contains(@class,'user-activity-history-item')][.//span[@data-cy='memberFor']]//span[@class='postTime']"
+  }
+}
+}
